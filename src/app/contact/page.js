@@ -413,27 +413,6 @@ function ContactForm() {
               </form>
             )}
           </div>
-
-          {/* Embedded Google Maps Placeholder */}
-          <div className="overflow-hidden rounded-2xl border border-gray-200 shadow-md bg-white">
-            <div className="bg-brand-primary p-4 text-white font-bold text-xs tracking-wider uppercase flex items-center">
-              <MapPin className="w-4 h-4 text-brand-accent mr-2" />
-              Office Location Map
-            </div>
-            <div className="w-full h-[300px] bg-brand-neutralLight relative">
-              <iframe
-                title="Credmax Finserve Office Location"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.5807954002613!2d77.32420957630236!3d28.582352875691068!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!1d1136!2d77.3255!3d28.5825!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
-                width="100%"
-                height="100%"
-                style={{ border: 0 }}
-                allowFullScreen=""
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                className="absolute inset-0"
-              ></iframe>
-            </div>
-          </div>
         </div>
 
       </div>
